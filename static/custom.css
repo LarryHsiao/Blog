@@ -1451,3 +1451,11 @@ body:has(.card) .tool-top-bar { display: none; }
 .card-group-row .card-group { margin: 0; }
 .card-all { font-size: 0.75rem; opacity: 0.65; white-space: nowrap; }
 .card-latest-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 0.3rem; margin-top: 0.3rem; font-size: 0.65rem; opacity: 0.85; white-space: nowrap; }
+
+/* Home card: recent posts under the latest one, and the post count */
+.card-recent { list-style: none; margin: 0.2rem 0 0; padding: 0; }
+.card-recent li { margin: 0; }
+.card-recent a { display: flex; justify-content: space-between; align-items: baseline; gap: 0.6rem; padding: 0.35rem 0.2rem; border-bottom: 1px solid var(--border-muted); text-decoration: none; font-size: 0.85rem; }
+.card-recent-title { flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.card-recent-date { flex: none; font-size: 0.7rem; opacity: 0.7; }
+.card-count { margin: 0.4rem 0 0; font-size: 0.75rem; text-align: right; opacity: 0.8; }

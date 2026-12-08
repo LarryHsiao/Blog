@@ -1,0 +1,42 @@
+# Larry Hsiao (蕭富云)
+
+> Senior mobile engineer based in New Taipei City, Taiwan. 12 years of mobile development, from native Android to cross-platform Flutter. Works in health tech (telemedicine, Bluetooth medical device integration). Builds and ships his own apps, and writes about Android, Flutter, and AI-agent workflows. This site is published in Chinese (default), English (/en/), and Japanese (/jp/).
+
+## About
+
+- [About (English)](https://larryhsiao.com/en/about/): background, career highlights, selected posts
+- [About (中文)](https://larryhsiao.com/about/)
+- [LinkedIn](https://www.linkedin.com/in/larryhsiao/): full work history
+- [GitHub](https://github.com/larryhsiao)
+
+## Career highlights
+
+- Jubo Health: built a smart care assistant app in Flutter from scratch and shipped it; WebRTC telemedicine module; Bluetooth device integration for products sold in North America, Japan, and Taiwan
+- CMoney: Android Team Leader of 3 engineers; raised the crash-free rate from 90% to 99% on a stock community app used by 450K+ investors; live voice streaming with Agora / WebRTC
+- Earlier: Android and backend work at Ogloba (gift-card purchase flow, localization for Russia, Ukraine, Indonesia, the Middle East), Amaryllo (WebRTC, IoT), and others since 2014
+
+## Posts
+
+The full list is at [/posts/](https://larryhsiao.com/posts/) (English: [/en/posts/](https://larryhsiao.com/en/posts/)). The home page shows only the latest few. Posts date back to 2018.
+
+Selected:
+
+- [What is an AI Agent, really?](https://larryhsiao.com/en/what-is-an-ai-agent-really/)
+- [Put the Plan on the Ticket](https://larryhsiao.com/en/put-the-plan-on-the-ticket/)
+- [The Only Gate That Waits](https://larryhsiao.com/en/the-only-gate-that-waits/)
+- [The Denominator Is the Hard Part](https://larryhsiao.com/en/the-denominator-is-the-hard-part/)
+- [Why Did a Failed Offline Request Send Itself After Reconnecting?](https://larryhsiao.com/en/offline-request-socket-race/)
+
+## Apps
+
+All of these are built by Larry on his own. Index: [/en/apps/](https://larryhsiao.com/en/apps/)
+
+- [Metis](https://larryhsiao.com/en/metis/): journal that resurfaces entries at the places they were written (iOS, Android). Flutter front end, Go backend, CI/CD
+- [Snotra](https://larryhsiao.com/en/snotra/): keeps meeting cadence, gifts, and follow-ups with the people you care about (iOS, Android)
+- [Iris](https://larryhsiao.com/en/iris/): desktop HUD for synced lyrics and album art (macOS)
+- [Orthanc](https://larryhsiao.com/en/orthanc/): one window for multiple Claude Code terminal sessions (Windows, macOS)
+- [Heimdall](https://larryhsiao.com/en/heimdall/), [Carpo](https://larryhsiao.com/en/carpo/), [Daeron](https://larryhsiao.com/en/daeron/), [Roäc](https://larryhsiao.com/en/roac/): desktop tools
+
+## Contact
+
+- larryhsiao@larryhsiao.com

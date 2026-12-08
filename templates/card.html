@@ -2,6 +2,10 @@
 {% extends "base.html" %}
 {% block title %}{{ config.title }}{% endblock title %}
 {% block profile_header %}{% endblock profile_header %}
+{% block head_extra %}
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Larry Hsiao","alternateName":"蕭富云","jobTitle":"Senior Mobile Engineer","url":"https://larryhsiao.com","email":"mailto:larryhsiao@larryhsiao.com","address":{"@type":"PostalAddress","addressLocality":"New Taipei City","addressCountry":"TW"},"knowsAbout":["Flutter","Android","Kotlin","WebRTC","Bluetooth Low Energy","AI agents"],"sameAs":["https://www.linkedin.com/in/larryhsiao/","https://github.com/larryhsiao"]}</script>
+{% endblock head_extra %}
+
 {% block content %}
 {% set data = load_data(path="data/links.toml") %}
 {% if lang == "en" %}{% set prefix = "/en" %}{% set author = config.extra.author_en %}{% set tagline = config.extra.tagline_en %}{% set slogan = config.extra.slogan_en %}{% set latest_label = "Latest post" %}{% set all_label = "All posts ›" %}
@@ -35,6 +39,14 @@
     </span>
     <span class="card-link-go">›</span>
   </a>
+  {% set_global total = 0 %}{% set_global first_year = "" %}{% set_global shown = 0 %}
+  {% for p in section.pages %}{% if not p.draft %}{% set_global total = total + 1 %}{% set_global first_year = p.date | date(format="%Y") %}{% endif %}{% endfor %}
+  <ul class="card-recent">
+    {% for p in section.pages %}{% if not p.draft and p.path != latest.path and shown < 4 %}{% set_global shown = shown + 1 %}
+    <li><a href="{{ p.path }}"><span class="card-recent-title">{{ p.title }}</span><span class="card-recent-date">{{ p.date | date(format="%F") }}</span></a></li>
+    {% endif %}{% endfor %}
+  </ul>
+  <p class="card-count"><a href="{{ prefix }}/posts/">{% if lang == "en" %}{{ total }} posts since {{ first_year }} ›{% elif lang == "jp" %}{{ first_year }}年から{{ total }}本の記事 ›{% else %}{{ first_year }} 年至今共 {{ total }} 篇文章 ›{% endif %}</a></p>
   {% endif %}
   {% for group in data.groups %}
   {% if group.links | length > 0 %}
