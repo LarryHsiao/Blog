@@ -568,6 +568,25 @@ html.tool-page-mode .tool-top-bar {
     color 0.2s ease,
     background 0.2s ease;
 }
+/* Phones: one row that scrolls sideways; .has-more (set in tool.html) fades
+   the right edge while pills remain past it. */
+@media (max-width: 640px) {
+  .tool-top-pills {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scrollbar-width: none;
+    /* overflow-x also clips vertically; leave room for the focus ring. */
+    padding-block: 3px;
+    margin-block: -3px;
+  }
+  .tool-top-pills::-webkit-scrollbar {
+    display: none;
+  }
+  .tool-top-pills.has-more {
+    -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 2.5rem), transparent);
+    mask-image: linear-gradient(to right, #000 calc(100% - 2.5rem), transparent);
+  }
+}
 .tool-top-pill-icon {
   width: 18px;
   height: 18px;

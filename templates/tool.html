@@ -23,4 +23,23 @@ get_section(path=page.ancestors | last) %} {% for sibling in parent.pages %}
 <article class="tool-page">
   <div class="tool-body">{{ page.content | safe }}</div>
 </article>
+<script>
+  (function () {
+    var pills = document.querySelector(".tool-top-pills");
+    var active = pills && pills.querySelector(".tool-top-pill.active");
+    if (!pills) return;
+    function markMore() {
+      var hidden = pills.scrollWidth - pills.clientWidth - pills.scrollLeft;
+      pills.classList.toggle("has-more", hidden > 1);
+    }
+    if (active) {
+      var row = pills.getBoundingClientRect();
+      var pill = active.getBoundingClientRect();
+      pills.scrollLeft += pill.left - row.left - (row.width - pill.width) / 2;
+    }
+    markMore();
+    pills.addEventListener("scroll", markMore, { passive: true });
+    window.addEventListener("resize", markMore);
+  })();
+</script>
 {% endblock content %}
