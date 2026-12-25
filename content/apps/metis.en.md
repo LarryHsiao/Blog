@@ -28,12 +28,18 @@ Some places fade after a single visit, but some moments wait quietly for you to 
 
 ## ✨ Features
 
-- 🗺️ **Map of memories** — every entry is pinned where it happened; walk back, and *"you've been here before"* brings the story with it
-- 📝 **Daily journal** — capture moments in words and photos, with a gentle prompt when the page is blank
-- 🏷️ **Tags** — type `#word` while writing to thread related entries together
-- 📅 **On this day** — revisit by calendar, or see what happened a year ago
-- 🔒 **Private by default** — lock with Face ID, fingerprint, or PIN, and blur entries from prying eyes
-- ☁️ **Cloud sync** — switch phones without losing a memory
+- 🗺️ **Memory Map** — Every entry is pinned to where it happened, automatically; remove or change the pin any time
+- 👣 **Footprint & Year in Review** — See the countries, regions and districts you have written in on a map, name places of your own, and look back on your year
+- 📝 **Daily Journal** — Words and photos, with prompts for the blank-page days
+- 📸 **Quick Shots** — Snap photos with no viewfinder from a widget, the app icon or quick settings, and write them up later
+- 🏷️ **Tags** — Organize with #hashtags and a tag cloud that links related entries
+- 📅 **On This Day** — Revisit past entries and photos from the same date in years gone by
+- 😊 **Mood** — Pick a mood in one tap; Today shows your week and looks back on last month
+- 🔒 **Privacy Lock** — Lock the app or a single entry with Face ID, fingerprint, or PIN, and blur it in your list
+- 🔐 **Locked Journals** — Every locked entry in one room, behind your lock
+- ☁️ **Cloud Sync** — Your journal lives in your account; switch phones without losing a memory
+- 👤 **Guest Mode** — Write journals on your phone without an account, and bring them in when you sign in
+- 🤖 **AI Tagging & Mood (optional)** — Turn on AI-suggested tags and mood for your entries; off by default, always yours to review before saving
 - 📱 **Cross-platform** — iOS & Android
 
 ---
@@ -47,6 +53,7 @@ Everything above is free. Pro lifts the limits and unlocks two extras:
 | 📷 Photos uploaded per day | Limited | Generous |
 | 🖼️ Photo resolution | Standard | High |
 | ✍️ Journal length | Standard | Extended |
+| 🤖 AI tagging per month | Limited | More |
 | 🔮 Future entries | — | ✓ |
 | 📄 PDF export | — | ✓ |
 
