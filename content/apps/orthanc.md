@@ -24,6 +24,10 @@ Orthanc 是一款 Windows 與 macOS 的桌面應用程式，於同一扇窗中�
 命名取自剛鐸的歐散克塔 — 艾辛格之心，藉真知晶球守望中土全境的高塔。
 
 <p class="orthanc-screenshot">
+<video src="/orthanc-highlights.mp4" poster="/orthanc-highlights-poster.jpg" width="1920" height="1290" autoplay muted loop playsinline controls aria-label="Orthanc 示範影片（示範資料）：分割窗格、做完的窗格亮黃、一點即複製、拖曳重排，以及 Link 窗格與 Git 窗格"></video>
+</p>
+
+<p class="orthanc-screenshot">
 <img src="/orthanc-link-pane.png" alt="Orthanc 視窗：上方是 Night Road 主題的 Link 窗格，三輛車各代表一個會談；下方三個終端機窗格（內容已模糊），右側是 Git 窗格"/>
 </p>
 
@@ -93,7 +97,7 @@ Orthanc 是一款 Windows 與 macOS 的桌面應用程式，於同一扇窗中�
 .orthanc-page figure { margin: 0 0 1rem; }
 .orthanc-page figure.orthanc-icon img { border-radius: 24px; }
 .orthanc-page .orthanc-screenshot { margin: 1.5rem 0; }
-.orthanc-page .orthanc-screenshot img { width: auto; height: auto; max-width: 100%; border-radius: 8px; border: 1px solid var(--border); object-fit: initial; }
+.orthanc-page .orthanc-screenshot img, .orthanc-page .orthanc-screenshot video { width: auto; height: auto; max-width: 100%; border-radius: 8px; border: 1px solid var(--border); object-fit: initial; }
 .orthanc-page h1 { margin-top: 0.5rem; }
 .orthanc-page h2 { text-align: left; }
 .orthanc-page ul { text-align: left; list-style: none; padding-left: 0; }
