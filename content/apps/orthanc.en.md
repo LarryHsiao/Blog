@@ -24,6 +24,10 @@ To be exact about launch: **each pane starts a shell**, not `claude` itself. You
 Named for the tower of Orthanc in Gondor — the heart of Isengard, which watched over Middle-earth through a palantír.
 
 <p class="orthanc-screenshot">
+<video src="/orthanc-highlights.en.mp4" poster="/orthanc-highlights-poster.jpg" width="1920" height="1362" autoplay muted loop playsinline controls aria-label="Orthanc demo video with sample data: splitting panes, a finished pane turning yellow, click-to-copy, dragging to rearrange, then the Link pane and the Git pane"></video>
+</p>
+
+<p class="orthanc-screenshot">
 <img src="/orthanc-link-pane.png" alt="The Orthanc window: the Link pane across the top in its Night Road theme, one vehicle for each of three sessions; three terminal panes below with their contents blurred, and the Git pane on the right"/>
 </p>
 
@@ -93,7 +97,7 @@ Anything not listed reaches the terminal untouched. `Ctrl+D` is bound on neither
 .orthanc-page figure { margin: 0 0 1rem; }
 .orthanc-page figure.orthanc-icon img { border-radius: 24px; }
 .orthanc-page .orthanc-screenshot { margin: 1.5rem 0; }
-.orthanc-page .orthanc-screenshot img { width: auto; height: auto; max-width: 100%; border-radius: 8px; border: 1px solid var(--border); object-fit: initial; }
+.orthanc-page .orthanc-screenshot img, .orthanc-page .orthanc-screenshot video { width: auto; height: auto; max-width: 100%; border-radius: 8px; border: 1px solid var(--border); object-fit: initial; }
 .orthanc-page h1 { margin-top: 0.5rem; }
 .orthanc-page h2 { text-align: left; }
 .orthanc-page ul { text-align: left; list-style: none; padding-left: 0; }

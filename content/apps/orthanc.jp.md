@@ -24,6 +24,10 @@ Orthanc は Windows と macOS 用のデスクトップアプリ。1 つのウィ
 名前はゴンドールのオルサンクの塔に由来します — アイゼンガルドの中心にあり、パランティーアを通して中つ国を見張った塔です。
 
 <p class="orthanc-screenshot">
+<video src="/orthanc-highlights.jp.mp4" poster="/orthanc-highlights-poster.jpg" width="1920" height="1362" autoplay muted loop playsinline controls aria-label="Orthanc のデモ動画（サンプルデータ）：ペインの分割、作業を終えたペインの黄色表示、クリックでコピー、ドラッグで並べ替え、Link ペインと Git ペイン"></video>
+</p>
+
+<p class="orthanc-screenshot">
 <img src="/orthanc-link-pane.png" alt="Orthanc のウィンドウ：上部は Night Road テーマの Link ペインで、3 台の車がそれぞれ 1 つのセッションを表す。下に 3 つのターミナルペイン（中身はぼかし）、右に Git ペイン"/>
 </p>
 
@@ -93,7 +97,7 @@ Orthanc は Windows と macOS 用のデスクトップアプリ。1 つのウィ
 .orthanc-page figure { margin: 0 0 1rem; }
 .orthanc-page figure.orthanc-icon img { border-radius: 24px; }
 .orthanc-page .orthanc-screenshot { margin: 1.5rem 0; }
-.orthanc-page .orthanc-screenshot img { width: auto; height: auto; max-width: 100%; border-radius: 8px; border: 1px solid var(--border); object-fit: initial; }
+.orthanc-page .orthanc-screenshot img, .orthanc-page .orthanc-screenshot video { width: auto; height: auto; max-width: 100%; border-radius: 8px; border: 1px solid var(--border); object-fit: initial; }
 .orthanc-page h1 { margin-top: 0.5rem; }
 .orthanc-page h2 { text-align: left; }
 .orthanc-page ul { text-align: left; list-style: none; padding-left: 0; }
