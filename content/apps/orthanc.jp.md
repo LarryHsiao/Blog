@@ -24,7 +24,7 @@ Orthanc は Windows と macOS 用のデスクトップアプリ。1 つのウィ
 名前はゴンドールのオルサンクの塔に由来します — アイゼンガルドの中心にあり、パランティーアを通して中つ国を見張った塔です。
 
 <p class="orthanc-screenshot">
-<video src="/orthanc-highlights.jp.mp4" poster="/orthanc-highlights-poster.jpg" width="1920" height="1290" autoplay muted loop playsinline controls aria-label="Orthanc のデモ動画（サンプルデータ）：ペインの分割、作業を終えたペインの黄色表示、クリックでコピー、ドラッグで並べ替え、Link ペインと Git ペイン"></video>
+<video src="/orthanc-highlights.jp.mp4" poster="/orthanc-highlights-poster.jpg" width="1920" height="1362" autoplay muted loop playsinline controls aria-label="Orthanc のデモ動画（サンプルデータ）：ペインの分割、作業を終えたペインの黄色表示、クリックでコピー、ドラッグで並べ替え、Link ペインと Git ペイン"></video>
 </p>
 
 <p class="orthanc-screenshot">

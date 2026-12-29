@@ -24,7 +24,7 @@ To be exact about launch: **each pane starts a shell**, not `claude` itself. You
 Named for the tower of Orthanc in Gondor — the heart of Isengard, which watched over Middle-earth through a palantír.
 
 <p class="orthanc-screenshot">
-<video src="/orthanc-highlights.en.mp4" poster="/orthanc-highlights-poster.jpg" width="1920" height="1290" autoplay muted loop playsinline controls aria-label="Orthanc demo video with sample data: splitting panes, a finished pane turning yellow, click-to-copy, dragging to rearrange, then the Link pane and the Git pane"></video>
+<video src="/orthanc-highlights.en.mp4" poster="/orthanc-highlights-poster.jpg" width="1920" height="1362" autoplay muted loop playsinline controls aria-label="Orthanc demo video with sample data: splitting panes, a finished pane turning yellow, click-to-copy, dragging to rearrange, then the Link pane and the Git pane"></video>
 </p>
 
 <p class="orthanc-screenshot">
